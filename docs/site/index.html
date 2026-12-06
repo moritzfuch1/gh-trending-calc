@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2026 GitHub Trending Thresholds &amp; Fork-Ratio Benchmarks (MIT Dataset)</title>
-  <meta name="description" content="Open-source 2026 empirical dataset and interactive calculator for GitHub Trending daily/weekly velocity floors, star-to-fork ratio health, and 5,000-star OSS compute grants." />
+  <title>Live 2026 GitHub Trending Thresholds &amp; Fork-Ratio Benchmarks (MIT Dataset)</title>
+  <meta name="description" content="Open-source 2026 live empirical dataset and interactive calculator for GitHub Trending daily/weekly velocity floors, star-to-fork ratio health, and pre-launch release pacing." />
   <meta name="robots" content="index, follow" />
   <style>
     :root { --bg: #0d1117; --card: #161b22; --border: #30363d; --fg: #e6edf3; --muted: #8b949e; --accent: #58a6ff; --ok: #3fb950; --warn: #d29922; }
@@ -36,15 +36,39 @@
 <body>
   <main>
     <section class="box">
-      <div class="mono" style="font-size:11px; color:var(--ok); font-weight:700; margin-bottom:6px;">OPEN-SOURCE MIT BENCHMARK DATASET (2026)</div>
+      <div class="mono" style="font-size:11px; color:var(--ok); font-weight:700; margin-bottom:6px;">OPEN-SOURCE MIT BENCHMARK DATASET (UPDATED <!-- LIVE_SNAPSHOT_DATE_START -->
+2026-12-06
+<!-- LIVE_SNAPSHOT_DATE_END -->)</div>
       <h1>GitHub Trending Daily Velocity &amp; Fork-Ratio Benchmarks</h1>
       <p>
-        GitHub Trending ranks short-term velocity relative to language boards rather than lifetime star totals. Use this offline benchmark widget to check 2026 language floors, flag star-to-fork skew below 6%, and estimate multi-day pacing for the 5,000-star OSS compute grant milestone.
+        GitHub Trending ranks short-term velocity relative to language boards rather than lifetime star totals. Use this offline benchmark widget and live daily threshold snapshot to check real language floors, flag star-to-fork skew below 6%, and pace Show HN, Product Hunt, or tagged release launches.
       </p>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
         <a class="btn btn-primary" href="https://gitstar.dev/tools/trending-calculator">Open full interactive calculator on GitStar &rarr;</a>
         <a class="btn" href="https://gitstar.dev/trending">Live 2026 language boards</a>
-        <a class="btn" href="https://gitstar.dev/github-stars-oss-grants">5,000-star OSS grant guide</a>
+        <a class="btn" href="https://gitstar.dev/is-buying-github-stars-safe">Star credibility &amp; safety guide</a>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Live observed GitHub Trending snapshot</h2>
+      <p>Observed directly from public <code>github.com/trending</code> language boards. Download <a href="./daily_history.csv">daily_history.csv</a> or <a href="./latest_snapshot.json">latest_snapshot.json</a> (MIT).</p>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr><th>Board</th><th>Daily floor (min - median)</th><th>Weekly floor (min - median)</th><th>Median fork %</th><th>Calculator</th></tr>
+          </thead>
+          <tbody>
+<!-- LIVE_SNAPSHOT_ROWS_START -->
+            <tr><td>All languages</td><td class="mono" style="color:var(--ok);">73 - 476 / day</td><td class="mono">496 - 2930 / wk</td><td class="mono">11.2%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=python">Plan All languages</a></td></tr>
+            <tr><td>Python</td><td class="mono" style="color:var(--ok);">13 - 243 / day</td><td class="mono">243 - 2284 / wk</td><td class="mono">13.7%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=python">Plan Python</a></td></tr>
+            <tr><td>TypeScript</td><td class="mono" style="color:var(--ok);">12 - 152 / day</td><td class="mono">112 - 738 / wk</td><td class="mono">14.4%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=typescript">Plan TypeScript</a></td></tr>
+            <tr><td>Rust</td><td class="mono" style="color:var(--ok);">174 - 209 / day</td><td class="mono">136 - 639 / wk</td><td class="mono">4.8%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=rust">Plan Rust</a></td></tr>
+            <tr><td>Go</td><td class="mono" style="color:var(--ok);">3 - 21 / day</td><td class="mono">7 - 244 / wk</td><td class="mono">9.7%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=go">Plan Go</a></td></tr>
+            <tr><td>JavaScript</td><td class="mono" style="color:var(--ok);">15 - 37 / day</td><td class="mono">455 - 798 / wk</td><td class="mono">9.8%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=typescript">Plan JavaScript</a></td></tr>
+<!-- LIVE_SNAPSHOT_ROWS_END -->
+          </tbody>
+        </table>
       </div>
     </section>
 
@@ -67,7 +91,7 @@
           <select id="bGoal">
             <option value="trending_daily">Daily language Trending (3-7d)</option>
             <option value="trending_weekly">Weekly language Trending (7-14d)</option>
-            <option value="grant">5,000-star OSS grant threshold (30d)</option>
+            <option value="launch_1k">1,000-star launch milestone (14-21d)</option>
           </select>
         </div>
         <div>
@@ -86,28 +110,9 @@
       </div>
     </section>
 
-    <section class="box">
-      <h2>2026 observed language board floors</h2>
-      <div style="overflow-x:auto;">
-        <table>
-          <thead>
-            <tr><th>Language</th><th>Daily floor</th><th>Weekly floor</th><th>Target fork %</th><th>Calculator</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Python</td><td class="mono" style="color:var(--ok);">70 - 125 / day</td><td class="mono">340 - 650 / wk</td><td class="mono">9%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=python">Plan Python</a></td></tr>
-            <tr><td>TypeScript</td><td class="mono" style="color:var(--ok);">65 - 115 / day</td><td class="mono">310 - 580 / wk</td><td class="mono">8%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=typescript">Plan TypeScript</a></td></tr>
-            <tr><td>Rust</td><td class="mono" style="color:var(--ok);">38 - 70 / day</td><td class="mono">190 - 360 / wk</td><td class="mono">7%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=rust">Plan Rust</a></td></tr>
-            <tr><td>Go</td><td class="mono" style="color:var(--ok);">42 - 75 / day</td><td class="mono">210 - 390 / wk</td><td class="mono">9%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=go">Plan Go</a></td></tr>
-            <tr><td>AI / MCP</td><td class="mono" style="color:var(--ok);">65 - 140 / day</td><td class="mono">350 - 700 / wk</td><td class="mono">10%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=ai-mcp">Plan AI / MCP</a></td></tr>
-            <tr><td>CLI / DevTools</td><td class="mono" style="color:var(--ok);">38 - 80 / day</td><td class="mono">185 - 410 / wk</td><td class="mono">8%</td><td><a href="https://gitstar.dev/tools/trending-calculator?lang=cli">Plan CLI</a></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
     <footer style="font-size:12.5px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
-      <span>MIT benchmark dataset maintained by <a href="https://gitstar.dev/">GitStar</a>.</span>
-      <span><a href="https://gitstar.dev/compare">2026 Provider Matrix</a> &middot; <a href="https://gitstar.dev/zh/github-trending-service">中文参考</a></span>
+      <span>MIT benchmark dataset maintained by <a href="https://gitstar.dev/">GitStar</a> (<a href="https://github.com/moritzfuch1/gh-trending-calc">source</a>).</span>
+      <span><a href="https://gitstar.dev/compare">2026 Provider Matrix</a> &middot; <a href="https://gitstar.dev/audit">Repo Configurator</a> &middot; <a href="https://gitstar.dev/zh/github-trending-service">中文参考</a></span>
     </footer>
   </main>
   <script>
@@ -128,7 +133,7 @@
         var b = B[elL.value] || B.python;
         var s = Math.max(0, parseInt(elS.value || "0", 10) || 0);
         var f = Math.max(0, parseInt(elF.value || "0", 10) || 0);
-        var needed = elG.value === "grant" ? Math.max(290, 5050 - s) : elG.value === "trending_weekly" ? b.w : b.d * 5;
+        var needed = elG.value === "launch_1k" ? Math.max(150, 1000 - s) : elG.value === "trending_weekly" ? b.w : b.d * 5;
         var forks = Math.max(5, Math.min(500, Math.max(0, Math.ceil((s + needed) * (b.f / 100)) - f)));
         var ratio = s > 0 ? ((f / s) * 100).toFixed(1) : "0.0";
         document.getElementById("oStars").textContent = "+" + needed.toLocaleString();

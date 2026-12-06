@@ -1,0 +1,909 @@
+{
+  "generated_at_utc": "2026-12-06T22:57:21.996Z",
+  "date_utc": "2026-12-06",
+  "source": "https://github.com/trending",
+  "calculator_url": "https://gitstar.dev/tools/trending-calculator",
+  "boards": [
+    {
+      "dateUtc": "2026-12-06",
+      "board": "all",
+      "horizon": "daily",
+      "repoCount": 13,
+      "minStars": 73,
+      "p25Stars": 307,
+      "medianStars": 476,
+      "maxStars": 2810,
+      "medianForkPct": 11.23,
+      "topRepo": "RinDig/icm-architect",
+      "topRepoPeriodStars": 2810,
+      "repos": [
+        {
+          "repo": "RinDig/icm-architect",
+          "periodStars": 2810,
+          "totalStars": 7210,
+          "forks": 633,
+          "forkPct": 8.78
+        },
+        {
+          "repo": "Niko1221/Strata",
+          "periodStars": 1171,
+          "totalStars": 53696,
+          "forks": 6197,
+          "forkPct": 11.54
+        },
+        {
+          "repo": "thesysdev/openui",
+          "periodStars": 1055,
+          "totalStars": 19218,
+          "forks": 1420,
+          "forkPct": 7.39
+        },
+        {
+          "repo": "debpalash/VoiceStudio",
+          "periodStars": 736,
+          "totalStars": 124473,
+          "forks": 13979,
+          "forkPct": 11.23
+        },
+        {
+          "repo": "Infisical/infisical",
+          "periodStars": 702,
+          "totalStars": 32551,
+          "forks": 2792,
+          "forkPct": 8.58
+        },
+        {
+          "repo": "andrewyng/openworker",
+          "periodStars": 498,
+          "totalStars": 21316,
+          "forks": 3120,
+          "forkPct": 14.64
+        },
+        {
+          "repo": "unslothai/unsloth",
+          "periodStars": 476,
+          "totalStars": 81639,
+          "forks": 7730,
+          "forkPct": 9.47
+        },
+        {
+          "repo": "ChromeDevTools/chrome-devtools-mcp",
+          "periodStars": 405,
+          "totalStars": 61321,
+          "forks": 5094,
+          "forkPct": 8.31
+        },
+        {
+          "repo": "ArnasDon/wacrm",
+          "periodStars": 357,
+          "totalStars": 3560,
+          "forks": 7458,
+          "forkPct": 209.49
+        },
+        {
+          "repo": "jundot/omlx",
+          "periodStars": 307,
+          "totalStars": 24739,
+          "forks": 2422,
+          "forkPct": 9.79
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "all",
+      "horizon": "weekly",
+      "repoCount": 15,
+      "minStars": 496,
+      "p25Stars": 1920,
+      "medianStars": 2930,
+      "maxStars": 14537,
+      "medianForkPct": 11.11,
+      "topRepo": "stablyai/orca",
+      "topRepoPeriodStars": 14537,
+      "repos": [
+        {
+          "repo": "stablyai/orca",
+          "periodStars": 14537,
+          "totalStars": 160085,
+          "forks": 10317,
+          "forkPct": 6.44
+        },
+        {
+          "repo": "elementalsouls/Claude-BugHunter",
+          "periodStars": 8163,
+          "totalStars": 35875,
+          "forks": 3544,
+          "forkPct": 9.88
+        },
+        {
+          "repo": "obra/superpowers",
+          "periodStars": 5922,
+          "totalStars": 333871,
+          "forks": 29942,
+          "forkPct": 8.97
+        },
+        {
+          "repo": "cathrynlavery/diagram-design",
+          "periodStars": 4816,
+          "totalStars": 79883,
+          "forks": 5612,
+          "forkPct": 7.03
+        },
+        {
+          "repo": "VoltAgent/awesome-design-md",
+          "periodStars": 4625,
+          "totalStars": 135742,
+          "forks": 14896,
+          "forkPct": 10.97
+        },
+        {
+          "repo": "zhouxiaoka/autoclip",
+          "periodStars": 4478,
+          "totalStars": 22627,
+          "forks": 3127,
+          "forkPct": 13.82
+        },
+        {
+          "repo": "mvanhorn/last30days-skill",
+          "periodStars": 4425,
+          "totalStars": 81431,
+          "forks": 7574,
+          "forkPct": 9.3
+        },
+        {
+          "repo": "kunkundi/crossdesk",
+          "periodStars": 2930,
+          "totalStars": 12054,
+          "forks": 1339,
+          "forkPct": 11.11
+        },
+        {
+          "repo": "google-labs-code/stitch-skills",
+          "periodStars": 2930,
+          "totalStars": 16959,
+          "forks": 1941,
+          "forkPct": 11.45
+        },
+        {
+          "repo": "p-e-w/heretic",
+          "periodStars": 2158,
+          "totalStars": 46006,
+          "forks": 8925,
+          "forkPct": 19.4
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "python",
+      "horizon": "daily",
+      "repoCount": 15,
+      "minStars": 13,
+      "p25Stars": 69,
+      "medianStars": 243,
+      "maxStars": 2810,
+      "medianForkPct": 13.68,
+      "topRepo": "RinDig/icm-architect",
+      "topRepoPeriodStars": 2810,
+      "repos": [
+        {
+          "repo": "RinDig/icm-architect",
+          "periodStars": 2810,
+          "totalStars": 7210,
+          "forks": 633,
+          "forkPct": 8.78
+        },
+        {
+          "repo": "Alishahryar1/free-claude-code",
+          "periodStars": 809,
+          "totalStars": 77788,
+          "forks": 12145,
+          "forkPct": 15.61
+        },
+        {
+          "repo": "debpalash/VoiceStudio",
+          "periodStars": 736,
+          "totalStars": 124473,
+          "forks": 13979,
+          "forkPct": 11.23
+        },
+        {
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "periodStars": 610,
+          "totalStars": 159904,
+          "forks": 16828,
+          "forkPct": 10.52
+        },
+        {
+          "repo": "andrewyng/openworker",
+          "periodStars": 498,
+          "totalStars": 21316,
+          "forks": 3120,
+          "forkPct": 14.64
+        },
+        {
+          "repo": "unslothai/unsloth",
+          "periodStars": 476,
+          "totalStars": 81639,
+          "forks": 7730,
+          "forkPct": 9.47
+        },
+        {
+          "repo": "jundot/omlx",
+          "periodStars": 307,
+          "totalStars": 24739,
+          "forks": 2422,
+          "forkPct": 9.79
+        },
+        {
+          "repo": "ethanplusai/sellbird",
+          "periodStars": 243,
+          "totalStars": 8761,
+          "forks": 1847,
+          "forkPct": 21.08
+        },
+        {
+          "repo": "figma/mcp-server-guide",
+          "periodStars": 203,
+          "totalStars": 2481,
+          "forks": 309,
+          "forkPct": 12.45
+        },
+        {
+          "repo": "karpathy/autoresearch",
+          "periodStars": 148,
+          "totalStars": 101506,
+          "forks": 13891,
+          "forkPct": 13.68
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "python",
+      "horizon": "weekly",
+      "repoCount": 18,
+      "minStars": 243,
+      "p25Stars": 578,
+      "medianStars": 2284,
+      "maxStars": 8163,
+      "medianForkPct": 11.09,
+      "topRepo": "elementalsouls/Claude-BugHunter",
+      "topRepoPeriodStars": 8163,
+      "repos": [
+        {
+          "repo": "elementalsouls/Claude-BugHunter",
+          "periodStars": 8163,
+          "totalStars": 35875,
+          "forks": 3544,
+          "forkPct": 9.88
+        },
+        {
+          "repo": "XiaoYouChR/Ghost-Downloader-3",
+          "periodStars": 4566,
+          "totalStars": 24952,
+          "forks": 1806,
+          "forkPct": 7.24
+        },
+        {
+          "repo": "zhouxiaoka/autoclip",
+          "periodStars": 4478,
+          "totalStars": 22627,
+          "forks": 3127,
+          "forkPct": 13.82
+        },
+        {
+          "repo": "mvanhorn/last30days-skill",
+          "periodStars": 4425,
+          "totalStars": 81431,
+          "forks": 7574,
+          "forkPct": 9.3
+        },
+        {
+          "repo": "RinDig/icm-architect",
+          "periodStars": 4134,
+          "totalStars": 7210,
+          "forks": 633,
+          "forkPct": 8.78
+        },
+        {
+          "repo": "HKUDS/CLI-Anything",
+          "periodStars": 3951,
+          "totalStars": 71468,
+          "forks": 6745,
+          "forkPct": 9.44
+        },
+        {
+          "repo": "Alishahryar1/free-claude-code",
+          "periodStars": 3397,
+          "totalStars": 77788,
+          "forks": 12145,
+          "forkPct": 15.61
+        },
+        {
+          "repo": "jingyaogong/minimind",
+          "periodStars": 3262,
+          "totalStars": 75792,
+          "forks": 10072,
+          "forkPct": 13.29
+        },
+        {
+          "repo": "CloakHQ/CloakBrowser",
+          "periodStars": 2409,
+          "totalStars": 35546,
+          "forks": 3046,
+          "forkPct": 8.57
+        },
+        {
+          "repo": "p-e-w/heretic",
+          "periodStars": 2158,
+          "totalStars": 46006,
+          "forks": 8925,
+          "forkPct": 19.4
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "typescript",
+      "horizon": "daily",
+      "repoCount": 15,
+      "minStars": 12,
+      "p25Stars": 81,
+      "medianStars": 152,
+      "maxStars": 1055,
+      "medianForkPct": 14.37,
+      "topRepo": "thesysdev/openui",
+      "topRepoPeriodStars": 1055,
+      "repos": [
+        {
+          "repo": "thesysdev/openui",
+          "periodStars": 1055,
+          "totalStars": 19218,
+          "forks": 1420,
+          "forkPct": 7.39
+        },
+        {
+          "repo": "Infisical/infisical",
+          "periodStars": 702,
+          "totalStars": 32551,
+          "forks": 2792,
+          "forkPct": 8.58
+        },
+        {
+          "repo": "ChromeDevTools/chrome-devtools-mcp",
+          "periodStars": 405,
+          "totalStars": 61321,
+          "forks": 5094,
+          "forkPct": 8.31
+        },
+        {
+          "repo": "ArnasDon/wacrm",
+          "periodStars": 357,
+          "totalStars": 3560,
+          "forks": 7458,
+          "forkPct": 209.49
+        },
+        {
+          "repo": "Hao0321/Editkin",
+          "periodStars": 284,
+          "totalStars": 1232,
+          "forks": 164,
+          "forkPct": 13.31
+        },
+        {
+          "repo": "cursor/plugins",
+          "periodStars": 250,
+          "totalStars": 22102,
+          "forks": 2778,
+          "forkPct": 12.57
+        },
+        {
+          "repo": "cheaper-inference/OmniRoute",
+          "periodStars": 201,
+          "totalStars": 92621,
+          "forks": 14606,
+          "forkPct": 15.77
+        },
+        {
+          "repo": "TauricResearch/TradingAgents",
+          "periodStars": 152,
+          "totalStars": 125615,
+          "forks": 24026,
+          "forkPct": 19.13
+        },
+        {
+          "repo": "every-app/open-seo",
+          "periodStars": 146,
+          "totalStars": 29888,
+          "forks": 4295,
+          "forkPct": 14.37
+        },
+        {
+          "repo": "openclaw/openclaw",
+          "periodStars": 106,
+          "totalStars": 395740,
+          "forks": 83096,
+          "forkPct": 21
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "typescript",
+      "horizon": "weekly",
+      "repoCount": 19,
+      "minStars": 112,
+      "p25Stars": 442,
+      "medianStars": 738,
+      "maxStars": 14537,
+      "medianForkPct": 11.45,
+      "topRepo": "stablyai/orca",
+      "topRepoPeriodStars": 14537,
+      "repos": [
+        {
+          "repo": "stablyai/orca",
+          "periodStars": 14537,
+          "totalStars": 160085,
+          "forks": 10317,
+          "forkPct": 6.44
+        },
+        {
+          "repo": "firecrawl/firecrawl",
+          "periodStars": 5254,
+          "totalStars": 217572,
+          "forks": 11654,
+          "forkPct": 5.36
+        },
+        {
+          "repo": "google-labs-code/stitch-skills",
+          "periodStars": 2930,
+          "totalStars": 16959,
+          "forks": 1941,
+          "forkPct": 11.45
+        },
+        {
+          "repo": "toeverything/AFFiNE",
+          "periodStars": 2797,
+          "totalStars": 82521,
+          "forks": 6234,
+          "forkPct": 7.55
+        },
+        {
+          "repo": "n8n-io/nod",
+          "periodStars": 2161,
+          "totalStars": 6986,
+          "forks": 1016,
+          "forkPct": 14.54
+        },
+        {
+          "repo": "thesysdev/openui",
+          "periodStars": 2111,
+          "totalStars": 19218,
+          "forks": 1420,
+          "forkPct": 7.39
+        },
+        {
+          "repo": "cursor/plugins",
+          "periodStars": 1728,
+          "totalStars": 22102,
+          "forks": 2778,
+          "forkPct": 12.57
+        },
+        {
+          "repo": "WhiteTowerAI/ohmygame",
+          "periodStars": 1590,
+          "totalStars": 5626,
+          "forks": 644,
+          "forkPct": 11.45
+        },
+        {
+          "repo": "hieunc229/mailflare",
+          "periodStars": 894,
+          "totalStars": 8790,
+          "forks": 1604,
+          "forkPct": 18.25
+        },
+        {
+          "repo": "Infisical/infisical",
+          "periodStars": 738,
+          "totalStars": 32551,
+          "forks": 2792,
+          "forkPct": 8.58
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "rust",
+      "horizon": "daily",
+      "repoCount": 3,
+      "minStars": 174,
+      "p25Stars": 192,
+      "medianStars": 209,
+      "maxStars": 505,
+      "medianForkPct": 4.83,
+      "topRepo": "dmtrKovalenko/fframes",
+      "topRepoPeriodStars": 505,
+      "repos": [
+        {
+          "repo": "dmtrKovalenko/fframes",
+          "periodStars": 505,
+          "totalStars": 6064,
+          "forks": 182,
+          "forkPct": 3
+        },
+        {
+          "repo": "donutbrowser/donutbrowser",
+          "periodStars": 209,
+          "totalStars": 4802,
+          "forks": 521,
+          "forkPct": 10.85
+        },
+        {
+          "repo": "LadybirdBrowser/ladybird",
+          "periodStars": 174,
+          "totalStars": 70765,
+          "forks": 3420,
+          "forkPct": 4.83
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "rust",
+      "horizon": "weekly",
+      "repoCount": 5,
+      "minStars": 136,
+      "p25Stars": 580,
+      "medianStars": 639,
+      "maxStars": 1536,
+      "medianForkPct": 10.47,
+      "topRepo": "grapedjuice/ytm-rs",
+      "topRepoPeriodStars": 1536,
+      "repos": [
+        {
+          "repo": "grapedjuice/ytm-rs",
+          "periodStars": 1536,
+          "totalStars": 3385,
+          "forks": 279,
+          "forkPct": 8.24
+        },
+        {
+          "repo": "rustdesk/rustdesk",
+          "periodStars": 1519,
+          "totalStars": 133579,
+          "forks": 21805,
+          "forkPct": 16.32
+        },
+        {
+          "repo": "magnitudedev/magnitude",
+          "periodStars": 639,
+          "totalStars": 10570,
+          "forks": 784,
+          "forkPct": 7.42
+        },
+        {
+          "repo": "lbjlaq/Antigravity-Manager",
+          "periodStars": 580,
+          "totalStars": 35024,
+          "forks": 3666,
+          "forkPct": 10.47
+        },
+        {
+          "repo": "LootJunkieAzza/NVForever",
+          "periodStars": 136,
+          "totalStars": 369,
+          "forks": 59,
+          "forkPct": 15.99
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "go",
+      "horizon": "daily",
+      "repoCount": 18,
+      "minStars": 3,
+      "p25Stars": 12,
+      "medianStars": 21,
+      "maxStars": 159,
+      "medianForkPct": 9.67,
+      "topRepo": "ollama/ollama",
+      "topRepoPeriodStars": 159,
+      "repos": [
+        {
+          "repo": "ollama/ollama",
+          "periodStars": 159,
+          "totalStars": 189383,
+          "forks": 19440,
+          "forkPct": 10.26
+        },
+        {
+          "repo": "GopeedLab/gopeed",
+          "periodStars": 133,
+          "totalStars": 29020,
+          "forks": 1902,
+          "forkPct": 6.55
+        },
+        {
+          "repo": "guohuiyuan/go-music-dl",
+          "periodStars": 54,
+          "totalStars": 7162,
+          "forks": 682,
+          "forkPct": 9.52
+        },
+        {
+          "repo": "Asymptote-Labs/agent-beacon",
+          "periodStars": 47,
+          "totalStars": 4103,
+          "forks": 363,
+          "forkPct": 8.85
+        },
+        {
+          "repo": "restic/restic",
+          "periodStars": 40,
+          "totalStars": 37752,
+          "forks": 2025,
+          "forkPct": 5.36
+        },
+        {
+          "repo": "Armur-Ai/Pentest-Swarm-AI",
+          "periodStars": 34,
+          "totalStars": 3440,
+          "forks": 655,
+          "forkPct": 19.04
+        },
+        {
+          "repo": "CarterPerez-dev/Cybersecurity-Projects",
+          "periodStars": 31,
+          "totalStars": 9828,
+          "forks": 1451,
+          "forkPct": 14.76
+        },
+        {
+          "repo": "traefik/traefik",
+          "periodStars": 30,
+          "totalStars": 66010,
+          "forks": 6348,
+          "forkPct": 9.62
+        },
+        {
+          "repo": "henrygd/beszel",
+          "periodStars": 21,
+          "totalStars": 27919,
+          "forks": 1242,
+          "forkPct": 4.45
+        },
+        {
+          "repo": "micro-editor/micro",
+          "periodStars": 19,
+          "totalStars": 30112,
+          "forks": 1422,
+          "forkPct": 4.72
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "go",
+      "horizon": "weekly",
+      "repoCount": 17,
+      "minStars": 7,
+      "p25Stars": 106,
+      "medianStars": 244,
+      "maxStars": 1880,
+      "medianForkPct": 8.26,
+      "topRepo": "tailscale/tailcat",
+      "topRepoPeriodStars": 1880,
+      "repos": [
+        {
+          "repo": "tailscale/tailcat",
+          "periodStars": 1880,
+          "totalStars": 12195,
+          "forks": 582,
+          "forkPct": 4.77
+        },
+        {
+          "repo": "JuliusBrussee/caveman",
+          "periodStars": 1694,
+          "totalStars": 125252,
+          "forks": 7353,
+          "forkPct": 5.87
+        },
+        {
+          "repo": "avelino/awesome-go",
+          "periodStars": 1329,
+          "totalStars": 197913,
+          "forks": 13828,
+          "forkPct": 6.99
+        },
+        {
+          "repo": "multica-ai/multica",
+          "periodStars": 1016,
+          "totalStars": 59305,
+          "forks": 7808,
+          "forkPct": 13.17
+        },
+        {
+          "repo": "GopeedLab/gopeed",
+          "periodStars": 768,
+          "totalStars": 29020,
+          "forks": 1902,
+          "forkPct": 6.55
+        },
+        {
+          "repo": "NdoleStudio/httpsms",
+          "periodStars": 733,
+          "totalStars": 7195,
+          "forks": 1258,
+          "forkPct": 17.48
+        },
+        {
+          "repo": "zzet/gortex",
+          "periodStars": 724,
+          "totalStars": 2848,
+          "forks": 295,
+          "forkPct": 10.36
+        },
+        {
+          "repo": "grafana/grafana",
+          "periodStars": 315,
+          "totalStars": 78483,
+          "forks": 15087,
+          "forkPct": 19.22
+        },
+        {
+          "repo": "tinygo-org/tinygo",
+          "periodStars": 244,
+          "totalStars": 18193,
+          "forks": 1144,
+          "forkPct": 6.29
+        },
+        {
+          "repo": "FiloSottile/age",
+          "periodStars": 239,
+          "totalStars": 24792,
+          "forks": 708,
+          "forkPct": 2.86
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "javascript",
+      "horizon": "daily",
+      "repoCount": 11,
+      "minStars": 15,
+      "p25Stars": 20,
+      "medianStars": 37,
+      "maxStars": 144,
+      "medianForkPct": 9.83,
+      "topRepo": "jackwener/OpenCLI",
+      "topRepoPeriodStars": 144,
+      "repos": [
+        {
+          "repo": "jackwener/OpenCLI",
+          "periodStars": 144,
+          "totalStars": 31892,
+          "forks": 3136,
+          "forkPct": 9.83
+        },
+        {
+          "repo": "laoma528/awesome-zhuiju-free",
+          "periodStars": 118,
+          "totalStars": 17675,
+          "forks": 1283,
+          "forkPct": 7.26
+        },
+        {
+          "repo": "4ian/GDevelop",
+          "periodStars": 59,
+          "totalStars": 29710,
+          "forks": 1710,
+          "forkPct": 5.76
+        },
+        {
+          "repo": "mksglu/context-mode",
+          "periodStars": 50,
+          "totalStars": 34915,
+          "forks": 2413,
+          "forkPct": 6.91
+        },
+        {
+          "repo": "WorldFlowAI/everything-claude-code",
+          "periodStars": 42,
+          "totalStars": 7177,
+          "forks": 1051,
+          "forkPct": 14.64
+        },
+        {
+          "repo": "sveltejs/svelte",
+          "periodStars": 37,
+          "totalStars": 90290,
+          "forks": 6031,
+          "forkPct": 6.68
+        },
+        {
+          "repo": "guoyue2010/lxmusic-",
+          "periodStars": 30,
+          "totalStars": 7427,
+          "forks": 361,
+          "forkPct": 4.86
+        },
+        {
+          "repo": "dataease/SQLBot",
+          "periodStars": 22,
+          "totalStars": 7290,
+          "forks": 970,
+          "forkPct": 13.31
+        },
+        {
+          "repo": "eslint/eslint",
+          "periodStars": 18,
+          "totalStars": 27696,
+          "forks": 5228,
+          "forkPct": 18.88
+        },
+        {
+          "repo": "node-red/node-red",
+          "periodStars": 17,
+          "totalStars": 23955,
+          "forks": 3995,
+          "forkPct": 16.68
+        }
+      ]
+    },
+    {
+      "dateUtc": "2026-12-06",
+      "board": "javascript",
+      "horizon": "weekly",
+      "repoCount": 5,
+      "minStars": 455,
+      "p25Stars": 521,
+      "medianStars": 798,
+      "maxStars": 4819,
+      "medianForkPct": 7.96,
+      "topRepo": "DietrichGebert/ponytail",
+      "topRepoPeriodStars": 4819,
+      "repos": [
+        {
+          "repo": "DietrichGebert/ponytail",
+          "periodStars": 4819,
+          "totalStars": 205922,
+          "forks": 11877,
+          "forkPct": 5.77
+        },
+        {
+          "repo": "coreyhaines31/marketingskills",
+          "periodStars": 1433,
+          "totalStars": 64781,
+          "forks": 9599,
+          "forkPct": 14.82
+        },
+        {
+          "repo": "mrdoob/three.js",
+          "periodStars": 798,
+          "totalStars": 120494,
+          "forks": 37180,
+          "forkPct": 30.86
+        },
+        {
+          "repo": "yuaotian/antigravity-proxy",
+          "periodStars": 521,
+          "totalStars": 6676,
+          "forks": 418,
+          "forkPct": 6.26
+        },
+        {
+          "repo": "greensock/GSAP",
+          "periodStars": 455,
+          "totalStars": 31925,
+          "forks": 2540,
+          "forkPct": 7.96
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+date_utc,board,horizon,repo_count,min_stars,p25_stars,median_stars,max_stars,median_fork_pct,top_repo,top_repo_period_stars
+2026-12-06,all,daily,13,73,307,476,2810,11.23,RinDig/icm-architect,2810
+2026-12-06,all,weekly,15,496,1920,2930,14537,11.11,stablyai/orca,14537
+2026-12-06,go,daily,18,3,12,21,159,9.67,ollama/ollama,159
+2026-12-06,go,weekly,17,7,106,244,1880,8.26,tailscale/tailcat,1880
+2026-12-06,javascript,daily,11,15,20,37,144,9.83,jackwener/OpenCLI,144
+2026-12-06,javascript,weekly,5,455,521,798,4819,7.96,DietrichGebert/ponytail,4819
+2026-12-06,python,daily,15,13,69,243,2810,13.68,RinDig/icm-architect,2810
+2026-12-06,python,weekly,18,243,578,2284,8163,11.09,elementalsouls/Claude-BugHunter,8163
+2026-12-06,rust,daily,3,174,192,209,505,4.83,dmtrKovalenko/fframes,505
+2026-12-06,rust,weekly,5,136,580,639,1536,10.47,grapedjuice/ytm-rs,1536
+2026-12-06,typescript,daily,15,12,81,152,1055,14.37,thesysdev/openui,1055
+2026-12-06,typescript,weekly,19,112,442,738,14537,11.45,stablyai/orca,14537
