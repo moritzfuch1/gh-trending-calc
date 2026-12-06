@@ -1,0 +1,23 @@
+{
+  "name": "gh-trending-calc",
+  "displayName": "GitHub Trending Thresholds & Fork-Ratio Checker",
+  "description": "Check 2026 GitHub Trending daily/weekly velocity floors and star-to-fork ratio health from the VS Code command palette.",
+  "version": "0.1.0",
+  "publisher": "gitstar-tools",
+  "license": "MIT",
+  "homepage": "https://gitstar.dev/tools/trending-calculator",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other", "Linters"],
+  "activationEvents": ["onCommand:ghTrendingCalc.check"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ghTrendingCalc.check",
+        "title": "GitHub Trending: Estimate Velocity & Fork Ratio"
+      }
+    ]
+  }
+}

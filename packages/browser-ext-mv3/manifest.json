@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Fork-Ratio & Trending Checker",
+  "version": "0.1.0",
+  "description": "Displays live star-to-fork ratio health and 2026 GitHub Trending language floors on public GitHub repository headers.",
+  "homepage_url": "https://gitstar.dev/tools/trending-calculator",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GitHub Trending Checker"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "gh-trending-checker@gitstar.dev",
+      "strict_min_version": "115.0"
+    }
+  }
+}

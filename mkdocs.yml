@@ -1,0 +1,6 @@
+site_name: GitHub Trending Velocity Benchmarks 2026
+site_url: https://gitstar.dev/trending
+docs_dir: docs/mkdocs
+nav:
+  - Overview: index.md
+  - Language Thresholds: thresholds.md

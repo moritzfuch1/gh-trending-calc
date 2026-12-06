@@ -1,0 +1,10 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: "npx",
+      args: ["-y", "gh-trending-calc", "gh-trending-mcp"]
+    })

@@ -1,0 +1,11 @@
+[package]
+name = "gh-trending-calc"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "GitHub Trending daily/weekly velocity, fork-ratio skew checker, and 5,000-star OSS grant calculator"
+homepage = "https://gitstar.dev/tools/trending-calculator"
+repository = "https://github.com/moritzfuch1/gh-trending-calc"
+documentation = "https://gitstar.dev/trending"
+keywords = ["github", "trending", "metrics", "cli", "open-source"]
+categories = ["command-line-utilities", "development-tools"]

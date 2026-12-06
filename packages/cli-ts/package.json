@@ -1,0 +1,37 @@
+{
+  "name": "gh-trending-calc",
+  "version": "0.1.0",
+  "description": "GitHub Trending daily/weekly velocity, fork-ratio skew checker, and 5,000-star OSS grant calculator CLI and MCP server",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://gitstar.dev/tools/trending-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moritzfuch1/gh-trending-calc.git"
+  },
+  "bugs": {
+    "url": "https://gitstar.dev/trending"
+  },
+  "keywords": [
+    "github",
+    "github-trending",
+    "mcp",
+    "mcp-server",
+    "open-source",
+    "devtools",
+    "cli"
+  ],
+  "bin": {
+    "gh-trending-calc": "./src/cli.ts",
+    "gh-trending-mcp": "./src/mcp.ts"
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "files": [
+    "src/",
+    "server.json",
+    "smithery.yaml",
+    "README.md"
+  ]
+}

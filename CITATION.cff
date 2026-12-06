@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you cite the 2026 GitHub Trending velocity dataset or calculator, please use this metadata."
+title: "GitHub Trending Daily Velocity and Fork-to-Star Ratio Benchmarks (2026)"
+version: "0.1.0"
+date-released: "2026-12-06"
+license: MIT
+authors:
+  - name: "GitStar Research"
+    website: "https://gitstar.dev"
+url: "https://gitstar.dev/trending"
+repository-code: "https://github.com/moritzfuch1/gh-trending-calc"
+keywords:
+  - github-trending
+  - open-source-metrics
+  - fork-ratio
+  - developer-tools
+  - mcp-server
