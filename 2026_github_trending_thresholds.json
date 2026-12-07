@@ -1,0 +1,71 @@
+{
+  "version": "2026.12",
+  "source": "https://gitstar.dev/trending",
+  "calculator": "https://gitstar.dev/tools/trending-calculator",
+  "license": "MIT",
+  "healthyForkRatioMinPct": 6,
+  "healthyForkRatioMaxPct": 15,
+  "ossComputeGrantStarFloor": 5000,
+  "boards": [
+    {
+      "slug": "python",
+      "label": "Python",
+      "dailyStarsMin": 70,
+      "dailyStarsMax": 125,
+      "weeklyStarsMin": 340,
+      "weeklyStarsMax": 650,
+      "recommendedForkPct": 9,
+      "note": "Local LLM runners, eval suites, and agent repos dominate."
+    },
+    {
+      "slug": "typescript",
+      "label": "TypeScript",
+      "dailyStarsMin": 65,
+      "dailyStarsMax": 115,
+      "weeklyStarsMin": 310,
+      "weeklyStarsMax": 580,
+      "recommendedForkPct": 8,
+      "note": "Browser devtools, MCP servers, and starter templates spike hardest midweek."
+    },
+    {
+      "slug": "rust",
+      "label": "Rust",
+      "dailyStarsMin": 38,
+      "dailyStarsMax": 70,
+      "weeklyStarsMin": 190,
+      "weeklyStarsMax": 360,
+      "recommendedForkPct": 7,
+      "note": "Lower daily bar with strong Show HN pull."
+    },
+    {
+      "slug": "go",
+      "label": "Go",
+      "dailyStarsMin": 42,
+      "dailyStarsMax": 75,
+      "weeklyStarsMin": 210,
+      "weeklyStarsMax": 390,
+      "recommendedForkPct": 9,
+      "note": "Self-hosted proxies, tunnels, and Kubernetes utilities rank steadily."
+    },
+    {
+      "slug": "ai-mcp",
+      "label": "AI / MCP",
+      "dailyStarsMin": 65,
+      "dailyStarsMax": 140,
+      "weeklyStarsMin": 350,
+      "weeklyStarsMax": 700,
+      "recommendedForkPct": 10,
+      "note": "Crowded category; fork balance and /llms.txt docs separate keepers from hype."
+    },
+    {
+      "slug": "cli",
+      "label": "CLI / DevTools",
+      "dailyStarsMin": 38,
+      "dailyStarsMax": 80,
+      "weeklyStarsMin": 185,
+      "weeklyStarsMax": 410,
+      "recommendedForkPct": 8,
+      "note": "Single-binary tools convert well once past 100 initial stars."
+    }
+  ]
+}

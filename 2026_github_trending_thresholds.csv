@@ -1,0 +1,7 @@
+slug,label,daily_stars_min,daily_stars_max,weekly_stars_min,weekly_stars_max,recommended_fork_pct,source_url
+python,Python,70,125,340,650,9,https://gitstar.dev/trending
+typescript,TypeScript,65,115,310,580,8,https://gitstar.dev/trending
+rust,Rust,38,70,190,360,7,https://gitstar.dev/trending
+go,Go,42,75,210,390,9,https://gitstar.dev/trending
+ai-mcp,AI / MCP,65,140,350,700,10,https://gitstar.dev/trending
+cli,CLI / DevTools,38,80,185,410,8,https://gitstar.dev/trending
