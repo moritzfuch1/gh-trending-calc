@@ -1,9 +1,12 @@
 # GitHub Trending 速度阈值与 Fork 比例计算器 (`gh-trending-calc`)
 
-面向开源维护者的只读 CLI 工具包、MCP Server、浏览器 MV3 徽章插件以及 2026 年 GitHub Trending 各语言分榜经验数据集。用于测算日榜/周榜所需 Star 增速、检测低于 6% 的异常 Star/Fork 比例，并规划 5,000 Star 开源算力资助门槛。
+面向开源维护者的只读 CLI 工具包、MCP Server、浏览器 MV3 徽章插件以及 2026 年 GitHub Trending 各语言分榜经验数据集。用于测算日榜/周榜所需 Star 增速、检测低于 6% 的异常 Star/Fork 比例，并规划 Show HN / Product Hunt 发版节奏。
 
 - 在线交互计算器：https://gitstar.dev/tools/trending-calculator
 - 2026 语言分榜阈值表：https://gitstar.dev/trending
+- Cloudflare Pages 基准镜像：https://gh-trending-benchmarks.pages.dev/
+- GitHub Pages 镜像：https://moritzfuch1.github.io/gh-trending-calc/
+- 公开 CSV 基准 Gist：https://gist.github.com/nils-w75/2a4c23900976f48aaabc9c69f8799819
 - 中文开源增长参考：https://gitstar.dev/zh/github-trending-service
 - 数据集协议：MIT (`dataset/2026_github_trending_thresholds.csv` / `.json`)
 
@@ -29,7 +32,7 @@ bun run packages/cli-ts/src/cli.ts --lang rust --stars 85 --forks 3 --days 7 --g
 Python CLI（零第三方依赖）：
 
 ```sh
-python3 packages/cli-py/src/gh_trending_calc/cli.py --lang python --stars 140 --forks 6 --goal grant
+python3 packages/cli-py/src/gh_trending_calc/cli.py --lang python --stars 140 --forks 6 --goal trending_weekly
 ```
 
 启动只读 MCP Server（提供 `estimate_trending_threshold` 与 `audit_fork_ratio` 两个工具）：

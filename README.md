@@ -4,6 +4,9 @@ Read-only developer utilities, live daily observed GitHub Trending threshold sna
 
 - Live interactive calculator: https://gitstar.dev/tools/trending-calculator
 - 2026 language board table: https://gitstar.dev/trending
+- Cloudflare Pages benchmark mirror: https://gh-trending-benchmarks.pages.dev/
+- GitHub Pages mirror: https://moritzfuch1.github.io/gh-trending-calc/
+- Open CSV & benchmark Gist: https://gist.github.com/nils-w75/2a4c23900976f48aaabc9c69f8799819
 - Star credibility and safety reference: https://gitstar.dev/is-buying-github-stars-safe
 - Live dataset license: MIT (`dataset/daily_history.csv`, `dataset/latest_snapshot.json`, `dataset/2026_github_trending_thresholds.csv`)
 - Chinese README: `README.zh-CN.md`
