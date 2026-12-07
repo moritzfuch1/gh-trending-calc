@@ -11,16 +11,16 @@ Read-only developer utilities, live daily observed GitHub Trending threshold sna
 ## Live observed GitHub Trending floors
 
 <!-- LIVE_TRENDING_START -->
-Live scraped from `github.com/trending` on `2026-12-06` (UTC) via `scripts/scrape_trending.ts`. Raw history: `dataset/daily_history.csv`.
+Live scraped from `github.com/trending` on `2026-12-07` (UTC) via `scripts/scrape_trending.ts`. Raw history: `dataset/daily_history.csv`.
 
 | Board | Daily floor (min - median) | Weekly floor (min - median) | Median fork % | Daily leader |
 | --- | --- | --- | --- | --- |
-| All languages | 73 - 476 / day | 496 - 2930 / wk | 11.2% | `RinDig/icm-architect` (+2810) |
-| Python | 13 - 243 / day | 243 - 2284 / wk | 13.7% | `RinDig/icm-architect` (+2810) |
-| TypeScript | 12 - 152 / day | 112 - 738 / wk | 14.4% | `thesysdev/openui` (+1055) |
-| Rust | 174 - 209 / day | 136 - 639 / wk | 4.8% | `dmtrKovalenko/fframes` (+505) |
-| Go | 3 - 21 / day | 7 - 244 / wk | 9.7% | `ollama/ollama` (+159) |
-| JavaScript | 15 - 37 / day | 455 - 798 / wk | 9.8% | `jackwener/OpenCLI` (+144) |
+| All languages | 73 - 416 / day | 405 - 3232 / wk | 10.7% | `RinDig/icm-architect` (+2723) |
+| Python | 17 - 201 / day | 169 - 2041 / wk | 14.2% | `RinDig/icm-architect` (+2723) |
+| TypeScript | 12 - 161 / day | 116 - 800 / wk | 14.4% | `thesysdev/openui` (+1056) |
+| Rust | 159 - 213 / day | 135 - 1004 / wk | 4.8% | `dmtrKovalenko/fframes` (+480) |
+| Go | 3 - 21 / day | 7 - 249 / wk | 9.7% | `ollama/ollama` (+146) |
+| JavaScript | 8 - 35 / day | 452 - 730 / wk | 9.8% | `jackwener/OpenCLI` (+138) |
 <!-- LIVE_TRENDING_END -->
 
 ## 2026 baseline reference bands

@@ -11,3 +11,15 @@ date_utc,board,horizon,repo_count,min_stars,p25_stars,median_stars,max_stars,med
 2026-12-06,rust,weekly,5,136,580,639,1536,10.47,grapedjuice/ytm-rs,1536
 2026-12-06,typescript,daily,15,12,81,152,1055,14.37,thesysdev/openui,1055
 2026-12-06,typescript,weekly,19,112,442,738,14537,11.45,stablyai/orca,14537
+2026-12-07,all,daily,12,73,306,416,2723,10.68,RinDig/icm-architect,2723
+2026-12-07,all,weekly,15,405,1928,3232,15240,11.12,stablyai/orca,15240
+2026-12-07,go,daily,18,3,12,21,146,9.67,ollama/ollama,146
+2026-12-07,go,weekly,17,7,103,249,1837,8.26,tailscale/tailcat,1837
+2026-12-07,javascript,daily,11,8,19,35,138,9.84,jackwener/OpenCLI,138
+2026-12-07,javascript,weekly,6,452,554,730,4730,7.38,DietrichGebert/ponytail,4730
+2026-12-07,python,daily,14,17,74,201,2723,14.19,RinDig/icm-architect,2723
+2026-12-07,python,weekly,18,169,606,2041,7983,11.09,elementalsouls/Claude-BugHunter,7983
+2026-12-07,rust,daily,3,159,186,213,480,4.83,dmtrKovalenko/fframes,480
+2026-12-07,rust,weekly,5,135,552,1004,1572,10.46,rustdesk/rustdesk,1572
+2026-12-07,typescript,daily,15,12,89,161,1056,14.38,thesysdev/openui,1056
+2026-12-07,typescript,weekly,19,116,381,800,15240,11.43,stablyai/orca,15240
