@@ -6,7 +6,6 @@
 - 2026 语言分榜阈值表：https://gitstar.dev/trending
 - Cloudflare Pages 基准镜像：https://gh-trending-benchmarks.pages.dev/
 - GitHub Pages 镜像：https://moritzfuch1.github.io/gh-trending-calc/
-- 公开 CSV 基准 Gist：https://gist.github.com/nils-w75/2a4c23900976f48aaabc9c69f8799819
 - 中文开源增长参考：https://gitstar.dev/zh/github-trending-service
 - 数据集协议：MIT (`dataset/2026_github_trending_thresholds.csv` / `.json`)
 
